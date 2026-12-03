@@ -24,4 +24,5 @@ Hi there! 👋 I’m a passionate Full Stack Web Developer with a knack for buil
 ---
 [![](https://komarev.com/ghpvc/?username=jaber-jayed&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img width="1600" height="700" alt="e36ec678-7984-4cdd-8e4c-a3932772ff8e" src="https://github.com/user-attachments/assets/4a823b11-a3cf-4343-b842-5831647a1249" />
+
