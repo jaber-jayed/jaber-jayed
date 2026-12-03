@@ -37,8 +37,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=20&duration=3000&pause=1000&color=39D353&background=00000000&center=true&vCenter=true&multiline=false&repeat=true&width=750&height=52&lines=Full+Stack+Website+Developer;Creating+modern+%26+responsive+web+applications;Frontend+to+Backend+%E2%80%94+complete+web+solutions;Building+fast%2C+secure+%26+scalable+websites;Turning+your+ideas+into+functional+web+reality.
-" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=20&duration=3000&pause=1000&color=39D353&background=00000000&center=true&vCenter=true&multiline=false&repeat=true&width=750&height=52&lines=Full+Stack+Website+Developer;Creating+modern+%26+responsive+web+applications;Frontend+to+Backend+%E2%80%94+complete+web+solutions;Building+fast%2C+secure+%26+scalable+websites;Turning+your+ideas+into+functional+web+reality." alt="Typing SVG" />
 
 <br/><br/>
 
