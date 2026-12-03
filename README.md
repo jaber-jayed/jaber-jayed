@@ -29,11 +29,11 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Hxni786&style=for-the-badge&color=0d3b20&label=PROFILE+VIEWS&labelColor=000000" />
+<img src="https://komarev.com/ghpvc/?username=jaber-jayed&style=for-the-badge&color=0d3b20&label=PROFILE+VIEWS&labelColor=000000" />
 &nbsp;
 <img src="https://img.shields.io/badge/STATUS-Open%20to%20Work-39d353?style=for-the-badge&labelColor=000000&logo=checkmarx&logoColor=39d353" />
 &nbsp;
-<img src="https://img.shields.io/badge/BASED-Pakistan-ffffff?style=for-the-badge&labelColor=000000" />
+<img src="https://img.shields.io/badge/BASED-Bogura,Bangladesh-ffffff?style=for-the-badge&labelColor=000000" />
 
 <br/><br/>
 
